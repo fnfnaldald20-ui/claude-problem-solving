@@ -1,0 +1,11 @@
+{
+  "name": "problem-solving",
+  "description": "복잡한 문제를 더 쉬운 문제로 바꾸는 사고 도구 모음 — 재정의·승자 탐색·소거·피드백 루프·전제 파헤치기. 막혔을 때 자동으로 발동한다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "fnfnaldald20-ui"
+  },
+  "license": "MIT",
+  "keywords": ["problem-solving", "debugging", "root-cause", "thinking", "korean"],
+  "skills": ["./skills/problem-solving"]
+}
